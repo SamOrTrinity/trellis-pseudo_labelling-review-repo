@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# large training artifacts / binaries
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.npz
+*.npy
+*.tar
+*.tar.gz
+
+# generated training folders
+ckpts/
+tb_logs/
+samples/
+
+# local env / cache
+.env
+.venv/
+venv/
